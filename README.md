@@ -1,16 +1,10 @@
-## Hi there 👋
-
-<!--
-**HannD3v/HannD3v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+const khanapi = {
+  name: "Moh. Khanapi",
+  age: 17,
+  location: "Bogor, West Java, Indonesia 🇮🇩",
+  school: "SMK Wikrama Bogor — Software & Game Development (PPLG)",
+  currentlyLearning: ["Next.js", "TypeScript", "Modern Front-end Architecture"],
+  beyondTheLaptop: ["Basketball 🏀", "Futsal ⚽", "Karate 🥋", "JavaScript Club 💻"],
+  onRepeat: ["Stand Here Alone", ".Feast", "Hindia", "Sheila On 7", "Lana Del Rey"],
+  portfolio: "https://mohkhanapi-portofolio.vercel.app",
+};
